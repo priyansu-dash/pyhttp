@@ -1,0 +1,9 @@
+[project]
+name = "pyhttp"
+version = "1.0.0"
+description = "A lightweight HTTP/1.1 server built from scratch using raw Python sockets"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+pyhttp = "app.main:main"
